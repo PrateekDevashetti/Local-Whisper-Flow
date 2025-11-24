@@ -1,5 +1,3 @@
-<div align=center><img src="./assets/icon-upscale.png" width="200" alt="WhisperMac" /></div>
-<div align=center><h1>WhisperMac</h1></div>
 
 Local first, extensible, privacy friendly and fast dictation app for macOS. It supports WhisperCPP, Vosk, mac's native Speech framework (all local) or cloud services like Gemini, or Mistral for transcribing things. This app is currently still in heavy beta, meaning you'll likely run into bugs or it just won't work the way you intend, but I still use it daily (and update frequently).
 
